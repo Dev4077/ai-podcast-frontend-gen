@@ -14,7 +14,6 @@ pnpm-debug.log*
 lerna-debug.log*
 
 # Editor directories and files
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -23,8 +22,6 @@ lerna-debug.log*
 *.sw?
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # OS files
@@ -45,3 +42,4 @@ coverage/
 temp_auto_push.bat
 temp_interactive_push.bat
 branch_structure.json
+config.bat
